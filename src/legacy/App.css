@@ -1,0 +1,50 @@
+.App {
+  min-height: 100vh;
+  background-color: #090A0F;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #090A0F;
+}
+::-webkit-scrollbar-thumb {
+  background: #272E3F;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333C52;
+}
+
+/* Reveal animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.reveal-up {
+  animation: fadeInUp 0.35s ease-out both;
+}
+
+/* Utility text */
+.text-jarvint-muted {
+  color: #94A3B8;
+}
+.text-jarvint-accent {
+  color: #22D3EE;
+}
+
+.gradient-text-jarvint {
+  background: linear-gradient(90deg, #3B82F6 0%, #22D3EE 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
